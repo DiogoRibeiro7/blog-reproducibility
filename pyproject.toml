@@ -83,7 +83,7 @@ optional = true
 duckdb = ">=1.1,<2.0"
 pandas = ">=2.2,<3.0"
 psutil = ">=6.0,<8.0"
-pyarrow = ">=17.0"
+pyarrow = ">=26.0.1"
 
 [build-system]
 requires = ["poetry-core>=2.2.0,<3.0.0"]
